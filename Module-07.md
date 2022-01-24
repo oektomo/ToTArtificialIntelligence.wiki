@@ -117,7 +117,9 @@ def predict():
     return str(pred)
 ```
 
-There is three route `/api/health', '/api/data', and '/api/predict' on above script.
-`/api/health` basiccaly are a status, a frontend or any script want to 
+There is three route `/api/health`, `/api/data`, and `/api/predict` on above script.
+`/api/health` basicaly are a status, a frontend or any script want to get result from Machine Learning Model.
+
 ## 7.5 Form Flask
 In this section we will learn about how to read data inputted from Form.
+
