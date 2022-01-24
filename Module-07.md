@@ -94,6 +94,30 @@ def greet_name(name):
 ...
 ```
 ## 7.4 API Flask
+Model are usually in backend, so if we are working in backend we should work with `api` route. 
+In this section we will learn how we can returning data using `api` route and returing in a `json` format. Below we create three route in our python script:
 
+```python
+# @app.route(rule ,option )
+@app.route('/api/health')
+def health_status():
+    return "Health!"
+
+@app.route('/api/data')
+def getData():
+    df = pd.read_csv(r'C:\Users\conne\Documents\Orbit\Module 7\API FLASK\advertising.csv')
+    return df.to_json()
+
+@app.route('/api/predict',methods=["GET","POST"])
+def predict():
+    # age = request.form['email_id']
+    # gender = request.form['password']
+    # pred = model.predict([age,gender])
+    pred = "3.4534"
+    return str(pred)
+```
+
+There is three route `/api/health', '/api/data', and '/api/predict' on above script.
+`/api/health` basiccaly are a status, a frontend or any script want to 
 ## 7.5 Form Flask
 In this section we will learn about how to read data inputted from Form.
