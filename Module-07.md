@@ -1,9 +1,9 @@
 # Deploying using Flask
-When we want to deploy our model into production (hopefully we can get to this stage) mostly and easily we deploy it in web application. To make web application the traditional way is a complex and long process. Luckily, there is Flask, it is a micro framework to help us test and deploy python program. Yes Flask can be used in python. So let's get started!
+When we want to deploy our model into production (hopefully we can get to this stage) mostly and easily we deploy it in web application. To make web application the traditional way is a complex and long process. Luckily, there is Flask! Flask is a micro framework to help us test and deploy python script. Yes Flask can be used in python. So let's get started!
 
 ## 7.1 Hello World Application using Flask
 ### Practice area
-To get started create `helloworld.py`{:.bash} file is the python script:
+To get started create `helloworld.py`{:.language-bash} file is the python script:
 ```python
 #!/usr/bin/env python3
 from distutils.log import debug
@@ -46,7 +46,20 @@ Now here's some explanation for the code block:
 
 
 ## 7.2 Routes in Flask
-on section before we only have one route that is
+on section before we only have one route that is `/` which resulting our root homepage. In this section we will add more routes like 
+
+```python
+    ...
+    return "Hello World!"
+
+@app.route('/greet')
+def greeting():
+    return "<h1>Good Morning!</h1>"
+
+    ...
+this code should resulting to add more route `homepage/greet` aside from `homepage`.
+re-run this code and check the route with typing: `localhost:5555/greet` in your browser
+```
 ## 7.3 Templates Flask
 
 ## 7.4 API Flask
