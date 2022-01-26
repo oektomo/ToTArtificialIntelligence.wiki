@@ -13,6 +13,41 @@ print(x)
 ```
 
 result:
-```python
+```bash
 [1 2 3 4]
+```
+
+### Example 2
+Create a Matrix (3x2) with nested brackets
+```python
+A = np.array([[1,2],[3,4],[5,6]])
+A
+```
+
+result:
+```bash
+A = np.array([[1,2],[3,4],[5,6]])
+A
+A = np.array([[1,2],[3,4],[5,6]])
+A
+array([[1, 2],
+       [3, 4],
+       [5, 6]])
+```
+
+let's check our matrices shape with `shape`:
+```python
+A.shape
+```
+result:
+```bash
+(3, 2)
+```
+
+```python
+x.shape
+```
+result:
+```bash
+(4,)
 ```
