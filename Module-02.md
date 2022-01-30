@@ -45,9 +45,55 @@ result:
 ```
 
 ```python
+
+While we are here, let's check our vector `x` shape too:
 x.shape
 ```
 result:
 ```bash
 (4,)
+```
+
+# Matrix Transposition
+First we generate matrix and print it:
+```python
+A = np.array([[1,2],[3,4],[5,6]])
+A
+```
+Then we transpose the matrix and store it in new variable:
+```python
+At = A.T
+```
+
+Then let's see the dimension of the original matrix comparing to the transpose one:
+```python
+A.shape
+```
+
+```python
+At.shape
+```
+
+# Matrix Addition
+First we create two matrix with the same dimension and print them:
+Matrix A:
+```python
+A = np.array([[1,2],[3,4],[5,6]])
+A
+```
+then, Matrix B:
+```python
+B = np.array([[2,5],[3,4],[5,6]])
+B
+```
+adding to Matrix C:
+```python
+C = A + B
+C
+```
+
+Adding matrix A with scalar
+```python
+C = A + 6
+C
 ```
