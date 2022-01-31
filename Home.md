@@ -31,14 +31,14 @@ https://docs.github.com/en/github/writing-on-github/working-with-advanced-format
 - EDA on Bank Churn Data.ipynb
 
 ## Day 6 - Linear Regression
-- gofile filenotfound
+
 ### Notebook + Dataset :
 - https://gofile.io/d/Jfx50L
 - Housing Case Study using Linear Regression.ipynb
 - Multiple Linear Regression on Housing Data.ipynb
 - Simple Linear Regression.ipynb
 
-### Linear Regression dengan Regularization:
+### Linear Regression with Regularization:
 https://gofile.io/d/zLtR05
 
 - Linear Regression with Regularization.ipynb 
@@ -46,12 +46,12 @@ https://gofile.io/d/zLtR05
 
 - advertising.csv
 - housing.csv
-### Supplement:
+### References Supplement:
 - https://dalex.drwhy.ai/python-dalex-fairness-regression.html
 - https://github.com/vbordalo/Communities-Crime
 
 ## Day 7 - Logistic Regression & Decision Tree
-gofile filenotfound
+*gofile filenotfound*
 
 - Bank Churn Binary Logistic Regression.ipynb
 - Bank_churn_modelling.csv
@@ -130,3 +130,4 @@ http://neuralnetworksanddeeplearning.com/chap1.html
 ## Day 15 - CNN
 - Module 9.zip
 
+## Day 16 - Transfer Learning

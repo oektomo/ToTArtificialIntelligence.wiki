@@ -263,7 +263,7 @@ body{
 .bg-color form{
     background-color: darkgray;
     padding: 20px;
-    margin: 10px;   
+    margin: 10px;
     box-shadow: 7px 8px 5px 0px rgba(0,0,0,0.75);
     border: 2px solid black;
 }
