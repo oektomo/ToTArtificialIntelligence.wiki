@@ -26,3 +26,11 @@ Now suppose we have two neuron with input ```x``` and output of ```z``` and w1 w
 
 ### References:
 [1]: http://neuralnetworksanddeeplearning.com/chap1.html
+
+## Deep Learning Basics
+
+## Optimation Topic
+- adam
+- nadam
+
+

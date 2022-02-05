@@ -1,11 +1,14 @@
 Welcome to the Training for Trainer of Artificial Intelligence wiki!
 https://github.com/oektomo/ToTArtificialIntelligence/wiki
 
-What will this wiki content?
+
+You can help me add some content and ask me to pull request
+
+**What will this wiki content?**
 
 This wiki are intended to be as a written module for Trainer in Artificial Intelligence
 
-What should include in every Chapter:
+**What should include in every Chapter:**
 
 1. Background Theory
 1. Code for learning
@@ -13,16 +16,16 @@ What should include in every Chapter:
 3. Image Result for code example 
 3. Exercise (hopefully)
 
-Panduan penulisan dari github:
+**Writing guide from github:**
 https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally
 
-Github Flavored Markdown Spec:
+**Github Flavored Markdown Spec:**
 https://github.github.com/gfm
 
-Basic writing and formatting syntax:
+**Basic writing and formatting syntax:**
 https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
-Working with advanced formatting:
+**Working with advanced formatting:**
 https://docs.github.com/en/github/writing-on-github/working-with-advanced-formatting
 
 # File List From ToT
@@ -64,7 +67,8 @@ https://gofile.io/d/zLtR05
 
 ```* = not available```
 
-## Day 8 - KNN and Ensembleclf_en.pkl
+## Day 8 - KNN and Ensemble
+- clf_en.pkl
 - clf_gini.pkl
 - Decision Tree Classifier.ipynb
 - Decision Tree Heart Disease Prediction Use Case.ipynb
@@ -130,4 +134,14 @@ http://neuralnetworksanddeeplearning.com/chap1.html
 ## Day 15 - CNN
 - Module 9.zip
 
-## Day 16 - Transfer Learning
+## Day 16 - Transfer Learning and Object Localization
+### Module 9 Deep Learning - Computer Vision
+**Practice notebook:** https://github.com/anshupandey/Computer-Vision/blob/master/Transfer%20Learning%20for%20CNNs/Transfer_Learning_Image_Classification_using_tensorflow.ipynb
+
+Some references for pre-trained models:
+- https://keras.io/api/applications/
+- tfhub.dev
+
+### Module 9 Object Localization
+
+
